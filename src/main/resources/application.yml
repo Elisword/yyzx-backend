@@ -1,0 +1,27 @@
+# Spring Boot 应用配置文件
+# 配置服务器端口、数据库连接和MyBatis Plus设置
+
+server:
+  # 服务器端口配置
+  port: 9090
+
+spring:
+  # 数据源配置
+  datasource:
+    # MySQL数据库连接URL
+    # jdbc:mysql://localhost:3306/yyzx - 连接到本地MySQL的yyzx数据库
+    # useUnicode=true&characterEncoding=utf8 - 设置字符编码为UTF-8
+    # useSSL=false - 禁用SSL连接
+    url: jdbc:mysql://localhost:3306/yyzx?useUnicode=true&characterEncoding=utf8&useSSL=false
+    # 数据库用户名
+    username: root
+    # 数据库密码
+    password: 20040628
+    # MySQL驱动类名
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+# MyBatis Plus配置
+mybatis-plus:
+  configuration:
+    # 启用SQL日志输出，用于调试和监控SQL执行
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl

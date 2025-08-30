@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yyzx.mapper.BeddetailsMapper">
+
+    <resultMap id="BaseResultMap" type="com.yyzx.pojo.Beddetails">
+            <id property="id" column="id" />
+            <result property="startDate" column="start_date" />
+            <result property="endDate" column="end_date" />
+            <result property="bedDetails" column="bed_details" />
+            <result property="customerId" column="customer_id" />
+            <result property="bedId" column="bed_id" />
+            <result property="isDeleted" column="is_deleted" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,start_date,end_date,bed_details,customer_id,bed_id,
+        is_deleted
+    </sql>
+</mapper>

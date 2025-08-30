@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<!--
+  MyBatis映射文件 - 登录相关SQL映射
+  
+  功能说明：
+  定义登录相关的SQL查询语句
+  将SQL语句与Java方法进行映射
+  
+  命名空间：
+  com.yyzx.mapper.LoginMapper - 对应LoginMapper接口
+-->
+<mapper namespace="com.yyzx.mapper.LoginMapper">
+
+    <!--
+      用户登录查询
+      
+      功能：
+      根据用户名和密码查询用户信息，验证登录凭据
+      
+      参数：
+      - username: 用户名
+      - password: 密码
+      
+      返回值：
+      - LoginUser对象：查询到用户时返回用户信息
+      - null：未查询到用户时返回null
+      
+      SQL说明：
+      - SELECT *: 查询所有字段
+      - FROM admin_user: 从admin_user表中查询
+      - WHERE username = #{username}: 用户名匹配条件
+      - AND password = #{password}: 密码匹配条件
+      - #{username}和#{password}: MyBatis参数占位符，防止SQL注入
+    -->
+    <select id="login" resultType="com.yyzx.pojo.LoginUser">
+        SELECT * FROM admin_user WHERE username = #{username} AND password = #{password}
+    </select>
+
+</mapper> 

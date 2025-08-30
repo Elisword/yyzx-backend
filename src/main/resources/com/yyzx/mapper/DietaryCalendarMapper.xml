@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yyzx.mapper.DietaryCalendarMapper">
+
+    <resultMap id="BaseResultMap" type="com.yyzx.pojo.DietaryCalendar">
+            <id property="id" column="id" />
+            <result property="dietaryId" column="dietary_id" />
+            <result property="dietaryType" column="dietary_type" />
+            <result property="weekDay" column="week_day" />
+            <result property="taste" column="taste" />
+            <result property="createOn" column="create_on" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,dietary_id,dietary_type,week_day,taste,create_on
+    </sql>
+</mapper>

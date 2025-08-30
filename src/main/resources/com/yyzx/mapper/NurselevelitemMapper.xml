@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yyzx.mapper.NurselevelitemMapper">
+
+    <resultMap id="BaseResultMap" type="com.yyzx.pojo.Nurselevelitem">
+            <id property="id" column="id" />
+            <result property="levelId" column="level_id" />
+            <result property="itemId" column="item_id" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,level_id,item_id
+    </sql>
+</mapper>
